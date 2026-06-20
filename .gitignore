@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+dist/
+.DS_Store
+*.zip
+download_repo.ps1
+download_node.ps1
+setup_git.ps1
